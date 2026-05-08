@@ -4,4 +4,5 @@ __pycache__
 my-env/
 /staticfiles
 .DS_Store
-.env
+config.bat
+node_modules
